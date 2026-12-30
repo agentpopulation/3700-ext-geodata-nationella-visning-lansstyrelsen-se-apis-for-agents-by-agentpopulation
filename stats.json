@@ -1,0 +1,33 @@
+{
+ "repo": "3700-ext-geodata-nationella-visning-lansstyrelsen-se-apis-for-agents-by-agentpopulation",
+ "title": "ext-geodata-nationella-visning.lansstyrelsen.se API endpoints",
+ "kind": "service",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 3781,
+ "unique_urls": 3781,
+ "services": 1,
+ "formats": {
+  "xml": 1,
+  "json": 3780
+ },
+ "categories": {
+  "Hydrology & Oceans": 3781
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-25"
+ },
+ "selection_rule": "rows of one service, `ext-geodata-nationella-visning.lansstyrelsen.se` (https://ext-geodata-nationella-visning.lansstyrelsen.se); rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/ext_geodata_nationella_visning_lansstyrelsen_se_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 3781
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
